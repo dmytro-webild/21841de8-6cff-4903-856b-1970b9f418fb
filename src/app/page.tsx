@@ -198,7 +198,7 @@ export default function LandingPage() {
         {
           id: "f1",          title: "Is the cap washable?",          content: "Yes, it is waterproof and fully dishwasher safe."},
         {
-          id: "f2",          title: "Does it work with any bottle?",          content: "It fits 95% of standard reusable bottles on the market."},
+          id: "f2",          title: "Does it work with any bottle?",          content: "Fits with most widemouth water bottles. Ex) Hydroflask, Camelbak, Yeti's, etc. "},
         {
           id: "f3",          title: "How often do I need to charge it?",          content: "Once every 2-3 weeks depending on usage."},
       ]}
